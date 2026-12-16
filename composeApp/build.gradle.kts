@@ -60,7 +60,7 @@ kotlin {
         webMain.dependencies {
             implementation(libs.kotlinx.browser)
         }
-        wasmJsTest.dependencies {
+        webTest.dependencies {
             implementation(libs.kotlin.test)
             implementation(libs.kotlinx.coroutines.test)
             implementation(libs.compose.uiTest)
